@@ -1,0 +1,20 @@
+{
+  "name": "tailcam",
+  "package": "tailcam",
+  "version": "1.0.0",
+  "title": "مكتبة tailcam للغة APL",
+  "description": "مكتبة tailcam للغة APL. كلمات عربية للغة APL تلف حزمة tailcam.",
+  "entry": "tailcam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tailcam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tailcam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tailcam"
+}
